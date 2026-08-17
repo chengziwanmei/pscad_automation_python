@@ -1,3 +1,5 @@
+
+
 # pscad_automation_python
  pscad的自动化库学习
 <!-- TOC -->
@@ -24,7 +26,7 @@ pscad V4.6.2
 
 * 配置pscad的自动化库`mhrc.automation`，附上官方的[下载地址](https://www.pscad.com/knowledge-base/article/369)
   
-  * 因为博主是用anaconda管理环境的，所以我在anaconda建了虚拟环境，把下载的自动化库`.whl`文件放到所在环境地址的`\anacoda\envs\虚拟环境名字\Scripts\`下。
+  * 因为博主是用anaconda管理环境的，所以我在anaconda建了虚拟环境，把下载的自动化库`.whl`文件放到所在环境地址的`\anaconda\envs\虚拟环境名字\Scripts\`下。
   
    * 在anaconda prompt里进入上述Scripts的文件夹下，并安装.whl文件
 
@@ -67,4 +69,3 @@ pscad.workspace().create_project("selection", "name", "path")
 ```
 待解决[1][2]处，欢迎大家一起学习探讨~
 ***
-
